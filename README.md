@@ -1,10 +1,13 @@
-![Otávio Kavinski — Project Archive, Vol. 01](./assets/archive.svg)
+![Otávio Kavinski — Project Archive, Edition 02](./assets/moth.svg)
 
-I'm a Computer Science student at **PUCPR** in Curitiba, Brazil. I'm currently studying algorithms and data structures in Python, with a growing interest in cybersecurity and artificial intelligence.
+I study Computer Science at **PUCPR** in Curitiba, Brazil. This collection follows my first semester, from a Python game to an ESP32 simulation.
+
+**Currently studying**　 Algorithms and data structures in Python  
+**Interests**　 Cybersecurity and artificial intelligence
 
 [LinkedIn](https://www.linkedin.com/in/otavio-kavinski-4538a22b6/)　 ↗
 
-## Selected work　 /　2026
+## 作品目録　 /　 Selected work
 
 ### 01　[Smart City](https://github.com/ot444444/deteccao-gas-smartcity)　·　Gas leak detection
 
@@ -28,6 +31,10 @@ I helped build the flashcard prototype in Processing and implemented the logic t
 
 A 2D action game inspired by Homer's *Odyssey*, built with my classmates in Construct 3.
 
+---
+
 ### 04　[Pedra, Papel e Tesoura](https://github.com/ot444444/pedra-papel-tesoura-python)
 
 My first Python game grew from a simple round of rock, paper, scissors into three modes, including one where you can watch the computer play against itself.
+
+![End of index — four projects](./assets/colophon.svg)
